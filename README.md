@@ -15,20 +15,32 @@
 
 ## Professional Summary
 
-Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZHkDxJMb3N3A6) (Remote - CST), with **14+ years of experience** specializing in front-end development and building scalable, user-focused web applications. Skilled in **React, TypeScript, Node, Redux, Next.js, GraphQL, and REST**, with extensive experience implementing solutions for **accessibility (WCAG 2.1 AA)**, **localization**, **responsive design**, and thorough testing (unit, integration, E2E). Proven track record of delivering impactful projects across healthcare, SaaS, travel, and online booking platforms, driving significant improvements in conversion rates and revenue. Quick learner, adaptable, and experienced working remotely in diverse, cross-functional teams.
+Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZHkDxJMb3N3A6) (Remote - CST), with **16+ years of experience** building scalable, user-focused web and mobile applications across the full stack. Skilled in **React, TypeScript, Next.js, Node, Java, React Native, GraphQL, and REST**, with extensive experience in **accessibility (WCAG 2.1 AA)**, **localization**, **responsive design**, and thorough testing (unit, integration, E2E). Proven track record delivering impactful projects across fintech, healthcare, media, travel, and SaaS platforms — driving measurable improvements in conversion rates and revenue. Adaptable and experienced working remotely in cross-functional teams across multiple time zones.
 
 
 ## Experience
 
+### [Gen Digital](https://www.gendigital.com/) (via Encora)
+
+**Senior Software Developer**
+*Jun 2025 – Present*
+
+- Developing features across multiple product lines — **GOBankingRates** (financial media), **CardCritics**, and **MoneyLion** (fintech marketplace) — spanning web, mobile, and backend systems
+- Contributing to the **Offer Badge Service API** (Java 21, Spring Boot), a personalized financial product recommendation engine with ML-powered transaction categorization and A/B testing via Split.io
+- Shipped marketplace features in the **MoneyLion mobile app** (React Native) including credit limit explainers and offer cards
+- Implemented RSS syndication feeds for major distribution partners (MSN, Yahoo, Flipboard, Google News) and ML-powered dynamic internal linking using **AWS Comprehend** and **OpenSearch**
+- Managed cross-pod infrastructure with **Terraform** across AWS, Snowflake, GitHub, and Okta
+
+
 ### [Transcarent](https://transcarent.com/) (via Encora)
 
 **Senior Software Developer**
-*Jan 2022 – Present*
+*Jan 2022 – May 2025 · 3 yrs 5 mos*
 
-- Contributed to the development and improvement of core products across the consumer-facing and admin-facing applications using **React**, **NextJS**, **TypeScript**, **GraphQL**, and **React Testing Library** to enhance user experience, expand access to care, support clients and care teams, and help reduce Total Cost of Care
-- Redesigned components for **WCAG 2.1 AA compliance**
-- Built a scalable **Stripe-based cost-sharing system** for flexible client billing scenarios
-- Implemented dynamic client campaign modals with **Contentful** integration, handling multiple active campaigns while ensuring only one is shown at a time
+- Developed and shipped features across consumer-facing and admin-facing healthcare applications using **React**, **Next.js**, **TypeScript**, **GraphQL**, and **React Testing Library**
+- Redesigned components for **WCAG 2.1 AA compliance**, improving accessibility across the platform
+- Built a scalable **Stripe-based cost-sharing system** supporting flexible client billing scenarios
+- Implemented dynamic client campaign modals with **Contentful** integration, handling multiple active campaigns with priority-based display logic
 
 
 ### [OpenTable](https://www.opentable.com/) (via Encora)
@@ -36,9 +48,9 @@ Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZ
 **Senior Software Developer**
 *Aug 2017 – Dec 2021 · 4 yrs 4 mos*
 
-- Migrated legacy jQuery-based applications into responsive, accessible **React** apps using **Redux**, **GraphQL**, **Express**, and **Cypress**, minimizing downtime
+- Migrated legacy jQuery-based applications into responsive, accessible **React** apps using **Redux**, **GraphQL**, **Express**, and **Cypress**, minimizing downtime during the transition
 - Collaborated with product and UX/UI teams on features driving up to **2700% conversion increases** and **12% incremental revenue** via **A/B testing**
-- Led technical debt resolution and product innovation during the COVID-19 pandemic
+- Led technical debt resolution and spearheaded product innovation to adapt the platform during the COVID-19 pandemic
 
 
 ### [Atlassian](https://www.atlassian.com/) (via Encora)
@@ -86,12 +98,12 @@ Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZ
 *Oct 2007 – Jul 2010 · 2 yrs 10 mos*
 
 - Designed and developed responsive and SEO-friendly **WordPress** templates
-- Created a humor blog called *El Mierdero*, which reached more than 100,000 daily unique visits
+- Created and operated *El Mierdero*, a humor blog built on **WordPress** that grew to **100,000+ daily unique visits**, monetized through **Google AdSense** and direct ad sales
 
 
 ## Education
 
-### Bachelor’s Degree in Telematics Engineering
+### Bachelor's Degree in Telematics Engineering
 
 **Facultad de Telemática**, Universidad de Colima
 *2006 – 2010*
