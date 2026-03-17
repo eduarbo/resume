@@ -15,7 +15,7 @@
 
 ## Professional Summary
 
-Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZHkDxJMb3N3A6) (Remote - CST), with **16+ years of experience** building scalable, user-focused web and mobile applications across the full stack. Skilled in **React, TypeScript, Next.js, Node, Java, React Native, GraphQL, and REST**, with extensive experience in **accessibility (WCAG 2.1 AA)**, **localization**, **responsive design**, and thorough testing (unit, integration, E2E). Proven track record delivering impactful projects across fintech, healthcare, media, travel, and SaaS platforms — driving measurable improvements in conversion rates and revenue. Adaptable and experienced working remotely in cross-functional teams across multiple time zones.
+Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZHkDxJMb3N3A6) (Remote - CST), with **16+ years of experience** building scalable, user-focused web applications across the full stack. Skilled in **React, TypeScript, Next.js, Node, Java, GraphQL, and REST**, with extensive experience in **accessibility (WCAG 2.1 AA)**, **localization**, **responsive design**, and thorough testing (unit, integration, E2E). Proven track record delivering impactful projects across fintech, healthcare, media, travel, and SaaS platforms, driving measurable improvements in conversion rates and revenue. Adaptable and experienced working remotely in cross-functional teams across multiple time zones.
 
 
 ## Experience
@@ -25,9 +25,8 @@ Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZ
 **Senior Software Developer**
 *Jun 2025 – Present*
 
-- Developing features across multiple product lines — **GOBankingRates** (financial media), **CardCritics**, and **MoneyLion** (fintech marketplace) — spanning web, mobile, and backend systems
+- Developing features across multiple product lines: **GOBankingRates** (financial media), **CardCritics**, and **MoneyLion** (fintech marketplace), spanning web and backend systems
 - Contributing to the **Offer Badge Service API** (Java 21, Spring Boot), a personalized financial product recommendation engine with ML-powered transaction categorization and A/B testing via Split.io
-- Shipped marketplace features in the **MoneyLion mobile app** (React Native) including credit limit explainers and offer cards
 - Implemented RSS syndication feeds for major distribution partners (MSN, Yahoo, Flipboard, Google News) and ML-powered dynamic internal linking using **AWS Comprehend** and **OpenSearch**
 - Managed cross-pod infrastructure with **Terraform** across AWS, Snowflake, GitHub, and Okta
 
@@ -94,10 +93,10 @@ Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZ
 
 ### Freelance
 
-**Front End Developer and Blogger**
+**Web Designer, Developer and Blogger**
 *Oct 2007 – Jul 2010 · 2 yrs 10 mos*
 
-- Designed and developed responsive and SEO-friendly **WordPress** templates
+- Designed, developed, and sold custom **WordPress** themes to other blog administrators who commissioned designs after seeing the custom work on personal projects
 - Created and operated *El Mierdero*, a humor blog built on **WordPress** that grew to **100,000+ daily unique visits**, monetized through **Google AdSense** and direct ad sales
 
 
