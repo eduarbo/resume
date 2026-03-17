@@ -28,7 +28,6 @@ Senior Software Developer based in [*Colima, México*](https://goo.gl/maps/Dq3yZ
 - Developing features across multiple product lines: **GOBankingRates** (financial media), **CardCritics**, and **MoneyLion** (fintech marketplace), spanning web and backend systems
 - Contributing to the **Offer Badge Service API** (Java 21, Spring Boot), a personalized financial product recommendation engine with ML-powered transaction categorization and A/B testing via Split.io
 - Implemented RSS syndication feeds for major distribution partners (MSN, Yahoo, Flipboard, Google News) and ML-powered dynamic internal linking using **AWS Comprehend** and **OpenSearch**
-- Managed cross-pod infrastructure with **Terraform** across AWS, Snowflake, GitHub, and Okta
 
 
 ### [Transcarent](https://transcarent.com/) (via Encora)
