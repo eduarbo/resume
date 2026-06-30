@@ -1,0 +1,180 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@page {
+  size: Letter;
+  margin: 0.5in 0.6in;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.4;
+  color: #222;
+}
+
+/* ── Header ── */
+
+h1 {
+  font-size: 18pt;
+  font-weight: 700;
+  text-align: center;
+  margin: 0;
+  color: #000;
+}
+
+h1 sub {
+  font-size: 11pt;
+  font-weight: 400;
+  color: #333;
+  vertical-align: baseline;
+}
+
+.contact {
+  text-align: center;
+  font-size: 9pt;
+  color: #444;
+  margin: 0.1em 0 0;
+}
+
+/* ── Section headings ── */
+
+h2 {
+  font-size: 10pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #000;
+  border-bottom: 1.5px solid #000;
+  padding-bottom: 0.1em;
+  margin: 0.75em 0 0.3em;
+  page-break-after: avoid;
+}
+
+/* ── Entry line (job / education header) ── */
+
+.entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0.5em 0 0.05em;
+  gap: 0.8em;
+  page-break-inside: avoid;
+  page-break-after: avoid;
+}
+
+h2 + .entry {
+  margin-top: 0.2em;
+}
+
+.entry strong {
+  font-weight: 700;
+}
+
+.entry .date {
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-transform: uppercase;
+  font-size: 8.5pt;
+  text-align: right;
+}
+
+/* Education degree sub-line */
+.entry-sub {
+  font-style: italic;
+  font-size: 9pt;
+  margin: 0 0 0.15em;
+  color: #333;
+}
+
+/* ── Paragraphs ── */
+
+p {
+  margin: 0.2em 0;
+}
+
+/* ── Bullet lists ── */
+
+ul {
+  margin: 0.08em 0 0.3em;
+  padding-left: 1.3em;
+  list-style-type: disc;
+}
+
+li {
+  margin-bottom: 0.06em;
+}
+
+/* ── Links ── */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── Page break control ── */
+
+.entry + ul {
+  page-break-before: avoid;
+}
+</style></head><body><h1 align="center">Eduardo Ruiz Macias<br /><sub>Senior Software Developer</sub></h1>
+<p class="contact">eduarbo@gmail.com | github.com/eduarbo</p>
+
+<h2 id="professional-summary">Professional Summary</h2>
+<p>Senior Software Developer based in <a href="https://goo.gl/maps/Dq3yZHkDxJMb3N3A6"><em>Colima, México</em></a> (Remote - CST), with <strong>16+ years of experience</strong> building scalable, user-focused web applications across the full stack. Skilled in <strong>React, TypeScript, Next.js, Node, Java, GraphQL, and REST</strong>, with extensive experience in <strong>accessibility (WCAG 2.1 AA)</strong>, <strong>localization</strong>, <strong>responsive design</strong>, and thorough testing (unit, integration, E2E). Proven track record delivering impactful projects across fintech, healthcare, media, travel, and SaaS platforms, driving measurable improvements in conversion rates and revenue. Adaptable and experienced working remotely in cross-functional teams across multiple time zones.</p>
+<h2 id="experience">Experience</h2>
+<p class="entry"><strong>Senior Software Developer</strong> at Gen Digital (via Encora)<span class="date">Jun 2025 – Present</span></p>
+<ul>
+<li>Developing features across multiple product lines: <strong>GOBankingRates</strong> (financial media), <strong>CardCritics</strong>, and <strong>MoneyLion</strong> (fintech marketplace), spanning web and backend systems</li>
+<li>Contributing to the <strong>Offer Badge Service API</strong> (Java 21, Spring Boot), a personalized financial product recommendation engine with ML-powered transaction categorization and A/B testing via Split.io</li>
+<li>Implemented RSS syndication feeds for major distribution partners (MSN, Yahoo, Flipboard, Google News) and ML-powered dynamic internal linking using <strong>AWS Comprehend</strong> and <strong>OpenSearch</strong></li>
+<li>Managed cross-pod infrastructure with <strong>Terraform</strong> across AWS, Snowflake, GitHub, and Okta</li>
+</ul>
+<p class="entry"><strong>Senior Software Developer</strong> at Transcarent (via Encora)<span class="date">Jan 2022 – May 2025 · 3 yrs 5 mos</span></p>
+<ul>
+<li>Developed and shipped features across consumer-facing and admin-facing healthcare applications using <strong>React</strong>, <strong>Next.js</strong>, <strong>TypeScript</strong>, <strong>GraphQL</strong>, and <strong>React Testing Library</strong></li>
+<li>Redesigned components for <strong>WCAG 2.1 AA compliance</strong>, improving accessibility across the platform</li>
+<li>Built a scalable <strong>Stripe-based cost-sharing system</strong> supporting flexible client billing scenarios</li>
+<li>Implemented dynamic client campaign modals with <strong>Contentful</strong> integration, handling multiple active campaigns with priority-based display logic</li>
+</ul>
+<p class="entry"><strong>Senior Software Developer</strong> at OpenTable (via Encora)<span class="date">Aug 2017 – Dec 2021 · 4 yrs 4 mos</span></p>
+<ul>
+<li>Migrated legacy jQuery-based applications into responsive, accessible <strong>React</strong> apps using <strong>Redux</strong>, <strong>GraphQL</strong>, <strong>Express</strong>, and <strong>Cypress</strong>, minimizing downtime during the transition</li>
+<li>Collaborated with product and UX/UI teams on features driving up to <strong>2700% conversion increases</strong> and <strong>12% incremental revenue</strong> via <strong>A/B testing</strong></li>
+<li>Led technical debt resolution and spearheaded product innovation to adapt the platform during the COVID-19 pandemic</li>
+</ul>
+<p class="entry"><strong>Senior Front End Developer</strong> at Atlassian (via Encora)<span class="date">Oct 2016 – Jun 2017 · 9 mos</span></p>
+<ul>
+<li>Developed <strong>Trello Power-Ups</strong> for <a href="https://support.atlassian.com/trello/docs/using-the-bitbucket-power-up/">Bitbucket</a>, <a href="https://trello.com/power-ups/586be36326cc4c7e9f70beb3">JIRA</a> and <a href="https://trello.com/power-ups/586be37142f94dc0871fbcbb">Confluence</a> using <strong>JavaScript</strong>, <strong>SCSS</strong>, and <strong>Webpack</strong> to attach branches, commits, and pull requests to cards and provide real-time status updates</li>
+<li>Assisted in developing a video collaboration Power-Up using <strong>React</strong> and <strong>OneSignal</strong> for push notifications, powered by the <strong>Atlassian Video Service</strong></li>
+<li>Used <strong>Atlassian Connect Express</strong> to simplify and accelerate the development of Atlassian integrations</li>
+</ul>
+<p class="entry"><strong>Senior Front End Developer</strong> at Encora Innovation Labs<span class="date">Jan 2016 – Sep 2016 · 9 mos</span></p>
+<ul>
+<li>Maintained, updated, and improved an <strong>Angular</strong> app called <a href="https://planningwith.cards/">Planning with Cards</a>, which uses the Planning Poker technique to estimate tasks</li>
+<li>Developed an in-house Knowledge Management platform using <strong>React</strong></li>
+</ul>
+<p class="entry"><strong>Front End Developer</strong> at Switchfly (via Encora)<span class="date">Mar 2013 – Dec 2015 · 2 yrs 10 mos</span></p>
+<ul>
+<li>Developed a user-friendly booking platform for call center travel agents, reducing onboarding time from six months to a few weeks</li>
+<li>Migrated Front End stack from <strong>FreeMarker</strong> to <strong>Ember</strong>, implementing <strong>TDD</strong> with <strong>Mocha</strong>, <strong>Jasmine</strong>, and <strong>Chai</strong></li>
+<li>Mentored and trained new hires and assisted developers in learning <strong>Ember</strong></li>
+<li>Ensured compliance with security standards (<strong>PCI-DSS</strong>)</li>
+</ul>
+<p class="entry"><strong>Front End Developer</strong> at Tango<span class="date">Aug 2010 – Feb 2013 · 2 yrs 7 mos</span></p>
+<ul>
+<li>Developed web applications for various markets, including simple static sites, <strong>WordPress</strong> templates, and complex <strong>Single Page Applications</strong> (SPAs) using technologies like <strong>Node</strong>, <strong>Ruby on Rails</strong>, <strong>Backbone</strong>, <strong>SproutCore</strong>, and <strong>jQuery</strong></li>
+<li>Trained a small team of juniors and interns in <strong>JavaScript</strong></li>
+</ul>
+<p class="entry"><strong>Web Designer, Developer and Blogger</strong> at Freelance<span class="date">Oct 2007 – Jul 2010 · 2 yrs 10 mos</span></p>
+<ul>
+<li>Designed, developed, and sold custom <strong>WordPress</strong> themes to other blog administrators who commissioned designs after seeing the custom work on personal projects</li>
+<li>Created and operated <em>El Mierdero</em>, a humor blog built on <strong>WordPress</strong> that grew to <strong>100,000+ daily unique visits</strong>, monetized through <strong>Google AdSense</strong> and direct ad sales</li>
+</ul>
+<h2 id="education">Education</h2>
+<p class="entry"><strong>Facultad de Telemática</strong>, Universidad de Colima<span class="date">2006 – 2010</span></p><p class="entry-sub">Bachelor&#39;s Degree in Telematics Engineering</p>
+<p class="entry"><strong>Bachillerato Técnico No. 1</strong>, Universidad de Colima<span class="date">2003 – 2006</span></p><p class="entry-sub">Associate Degree as Technical Programmer Analyst</p>
+</body></html>

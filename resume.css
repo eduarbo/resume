@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+@page {
+  size: Letter;
+  margin: 0.65in 0.7in;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.5;
+  color: #2d2d2d;
+}
+
+/* ── Header ── */
+
+h1 {
+  font-size: 24pt;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+  color: #111;
+  letter-spacing: -0.02em;
+}
+
+h1 sub {
+  display: block;
+  font-size: 10.5pt;
+  font-weight: 400;
+  color: #666;
+  letter-spacing: 0.04em;
+  margin-top: 0.15em;
+  vertical-align: baseline;
+}
+
+.contact {
+  text-align: center;
+  font-size: 8.5pt;
+  color: #888;
+  margin: 0.4em 0 0;
+  letter-spacing: 0.02em;
+}
+
+/* ── Section headings ── */
+
+h2 {
+  font-size: 8pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #555;
+  border-bottom: 0.5pt solid #ccc;
+  padding-bottom: 0.3em;
+  margin: 1.6em 0 0.8em;
+  page-break-after: avoid;
+}
+
+/* ── Entry header ── */
+
+.entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 1em 0 0.2em;
+  gap: 1em;
+  page-break-inside: avoid;
+  page-break-after: avoid;
+}
+
+h2 + .entry {
+  margin-top: 0.3em;
+}
+
+.entry-main {
+  flex: 1;
+  font-size: 9.5pt;
+}
+
+.entry-main strong {
+  font-weight: 600;
+  color: #111;
+}
+
+.entry .date {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-size: 8pt;
+  font-weight: 500;
+  color: #888;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* Education sub-line */
+.entry-sub {
+  font-style: italic;
+  font-size: 9pt;
+  margin: 0.05em 0 0;
+  color: #666;
+}
+
+/* ── Paragraphs ── */
+
+p {
+  margin: 0.3em 0;
+}
+
+/* ── Bullet lists ── */
+
+ul {
+  margin: 0.2em 0 0.5em;
+  padding-left: 1.2em;
+}
+
+li {
+  margin-bottom: 0.25em;
+  padding-left: 0.15em;
+}
+
+li::marker {
+  color: #bbb;
+  font-size: 0.7em;
+}
+
+/* ── Links ── */
+
+a {
+  color: #2d2d2d;
+  text-decoration: none;
+  border-bottom: 0.5pt solid #ccc;
+  padding-bottom: 0.02em;
+}
+
+a:hover {
+  border-color: #2d2d2d;
+}
+
+/* ── Page break control ── */
+
+.entry + ul {
+  page-break-before: avoid;
+}
